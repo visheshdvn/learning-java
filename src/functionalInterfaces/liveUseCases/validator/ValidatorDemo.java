@@ -1,7 +1,5 @@
 package functionalInterfaces.liveUseCases.validator;
 
-import java.util.concurrent.CompletableFuture;
-
 public class ValidatorDemo
 {
 	static void main()
